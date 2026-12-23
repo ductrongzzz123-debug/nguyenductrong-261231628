@@ -12,4 +12,4 @@ Sinh viên năm thứ nhất lớp **Công nghệ thông tin3-K67-261231628**–
 - **Ngoại ngữ:** Đọc hiểu tài liệu kỹ thuật tiếng Anh.
 
 ## Liên kết
-- GitHub: `[https://github.com/](https://github.com/)<nguyenductrong-261231628>
+- GitHub: `https://github.com/<nguyenductrong-261231628>`
