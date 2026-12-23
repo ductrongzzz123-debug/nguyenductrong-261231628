@@ -1,16 +1,15 @@
-## Hi there 👋
+# Xin chào, mình là Nguyễn Đức Trọng
 
-<!--
-**ductrongzzz123-debug/ductrongzzz123-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sinh viên năm thứ nhất ngành **Công nghệ thông tin** – **Trường Đại học Giao thông Vận tải (UTC)**, định hướng phát triển Web.
 
-Here are some ideas to get you started:
+## Mục tiêu nghề nghiệp
+- Ngắn hạn (năm 1–2): Nắm vững nền tảng lập trình, cấu trúc dữ liệu – giải thuật, quản lý mã nguồn với Git/GitHub và xây dựng các sản phẩm Web cơ bản.
+- Dài hạn (Fresher/Junior Web Developer): Phát triển ứng dụng Web hoàn chỉnh, tối ưu hiệu năng, bảo mật và làm việc hiệu quả trong môi trường đội nhóm.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Kỹ năng đang học & công cụ
+- **Ngôn ngữ & nền tảng:** C, C++ (mảng, struct, file I/O, lưu đồ thuật toán), HTML/CSS/JavaScript (đang mở rộng).
+- **Môi trường & công cụ:** Git, GitHub, VMware (kiểm thử Windows VM), VS Code.
+- **Ngoại ngữ:** Đọc hiểu tài liệu kỹ thuật tiếng Anh.
+
+## Liên kết
+- GitHub: `https://github.com/<ductrongzzz123-debug>`
