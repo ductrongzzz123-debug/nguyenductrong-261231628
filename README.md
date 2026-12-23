@@ -12,4 +12,4 @@ Sinh viên năm thứ nhất ngành **Công nghệ thông tin** – **Trường 
 - **Ngoại ngữ:** Đọc hiểu tài liệu kỹ thuật tiếng Anh.
 
 ## Liên kết
-- GitHub: `https://github.com/<ductrongzzz123-debug>`
+- GitHub: `[https://github.com/](https://github.com/)<nguyenductrong-261231628>
