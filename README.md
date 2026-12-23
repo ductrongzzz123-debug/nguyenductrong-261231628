@@ -1,6 +1,6 @@
-# Xin chào, mình là Nguyễn Đức Trọng
+# Em là Nguyễn Đức Trọng-
 
-Sinh viên năm thứ nhất ngành **Công nghệ thông tin** – **Trường Đại học Giao thông Vận tải (UTC)**, định hướng phát triển Web.
+Sinh viên năm thứ nhất lớp **Công nghệ thông tin3-K67-261231628**– **Trường Đại học Giao thông Vận tải (UTC)**, định hướng phát triển Web.
 
 ## Mục tiêu nghề nghiệp
 - Ngắn hạn (năm 1–2): Nắm vững nền tảng lập trình, cấu trúc dữ liệu – giải thuật, quản lý mã nguồn với Git/GitHub và xây dựng các sản phẩm Web cơ bản.
